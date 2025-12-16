@@ -10,7 +10,6 @@ import SkeletonGrid from "../../components/Common/SkeletonGrid/SkeletonGrid";
 export default function Home() {
     const [news, setNews] = useState([]);
     const [loading, setLoading] = useState(false);
-    const [error, setError] = useState("");
 
     const { currentItems, totalPages, currentPage, setCurrentPage } =
         usePagination(news, 10);
@@ -18,7 +17,7 @@ export default function Home() {
     const handleLoad = async (url) => {
         try {
             setLoading(true);
-            setError("");
+           
 
             const data = await fetchRss(url);
             setNews(Array.isArray(data) ? data : []);

@@ -43,10 +43,3 @@ The app fetches RSS XML data through a **Node.js backend**, parses it, and displ
 cd backend
 npm install
 node server.js
-
-## Run Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
