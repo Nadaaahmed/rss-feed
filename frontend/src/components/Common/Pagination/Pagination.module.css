@@ -1,0 +1,41 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+button {
+    min-width: 36px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #f1f5f9;
+    color: #6d6666;
+}
+
+.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+
+@media (max-width: 500px) {
+    .pagination {
+        flex-wrap: wrap;
+    }
+
+    button {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,17 @@
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: clamp(16px, 4vw, 32px);
+    width: 100%;
+}
+
+.title {
+    text-align: center;
+    font-weight: 800;
+    margin-bottom: clamp(20px, 5vw, 40px);
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    -webkit-background-clip: text;
+    color: transparent;
+    line-height: 1.2;
+    font-size: clamp(22px, 5vw, 36px);
+}
